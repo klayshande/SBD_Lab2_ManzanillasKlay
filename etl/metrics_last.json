@@ -1,0 +1,42 @@
+{
+ "ejecucion": "20261220_000106",
+ "exito": true,
+ "segundos": 13.74,
+ "metricas": [
+  {
+   "fuente": "API",
+   "leidos": 16,
+   "normalizados": 2,
+   "depurados": 0,
+   "rechazados": 0,
+   "insertados": 16
+  },
+  {
+   "fuente": "JSON",
+   "leidos": 68,
+   "normalizados": 33,
+   "depurados": 3,
+   "rechazados": 5,
+   "insertados": 60
+  },
+  {
+   "fuente": "CSV",
+   "leidos": 30810,
+   "normalizados": 12900,
+   "depurados": 210,
+   "rechazados": 600,
+   "insertados": 30000
+  }
+ ],
+ "rechazos_por_motivo": {
+  "titulo nulo/vacío": 120,
+  "fecha inválida o con formato desconocido": 100,
+  "horas_estimadas inválidas": 90,
+  "fecha_cierre anterior a fecha_creacion": 80,
+  "estado inconsistente con fecha_cierre": 80,
+  "integridad referencial: repositorio inexistente": 70,
+  "integridad referencial: desarrollador inexistente": 60,
+  "email faltante": 3,
+  "email con formato inválido": 2
+ }
+}

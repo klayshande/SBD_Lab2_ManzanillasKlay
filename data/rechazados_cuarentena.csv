@@ -1,0 +1,606 @@
+fuente,referencia,motivo
+JSON,sinemail0,email faltante (NOT NULL)
+JSON,sinemail1,email faltante (NOT NULL)
+JSON,sinemail2,email faltante (NOT NULL)
+JSON,mailmalo0,email con formato inválido
+JSON,mailmalo1,email con formato inválido
+CSV,id_ticket=30006,titulo nulo/vacío
+CSV,id_ticket=30168,fecha inválida o con formato desconocido
+CSV,id_ticket=30274,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30460,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30024,titulo nulo/vacío
+CSV,id_ticket=30256,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30251,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30486,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30144,fecha inválida o con formato desconocido
+CSV,id_ticket=30344,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30322,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30268,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30493,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30198,fecha inválida o con formato desconocido
+CSV,id_ticket=30261,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30232,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30506,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30197,fecha inválida o con formato desconocido
+CSV,id_ticket=30008,titulo nulo/vacío
+CSV,id_ticket=30052,titulo nulo/vacío
+CSV,id_ticket=30068,titulo nulo/vacío
+CSV,id_ticket=30229,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30254,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30154,fecha inválida o con formato desconocido
+CSV,id_ticket=30083,titulo nulo/vacío
+CSV,id_ticket=30371,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30497,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30559,estado inconsistente con fecha_cierre
+CSV,id_ticket=30036,titulo nulo/vacío
+CSV,id_ticket=30189,fecha inválida o con formato desconocido
+CSV,id_ticket=30396,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30292,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30462,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30199,fecha inválida o con formato desconocido
+CSV,id_ticket=30406,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30217,fecha inválida o con formato desconocido
+CSV,id_ticket=30564,estado inconsistente con fecha_cierre
+CSV,id_ticket=30205,fecha inválida o con formato desconocido
+CSV,id_ticket=30057,titulo nulo/vacío
+CSV,id_ticket=30119,titulo nulo/vacío
+CSV,id_ticket=30434,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30540,estado inconsistente con fecha_cierre
+CSV,id_ticket=30129,fecha inválida o con formato desconocido
+CSV,id_ticket=30495,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30364,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30055,titulo nulo/vacío
+CSV,id_ticket=30398,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30245,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30597,estado inconsistente con fecha_cierre
+CSV,id_ticket=30296,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30470,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30250,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30045,titulo nulo/vacío
+CSV,id_ticket=30282,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30051,titulo nulo/vacío
+CSV,id_ticket=30042,titulo nulo/vacío
+CSV,id_ticket=30483,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30485,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30571,estado inconsistente con fecha_cierre
+CSV,id_ticket=30411,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30263,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30329,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30320,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30015,titulo nulo/vacío
+CSV,id_ticket=30424,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30228,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30458,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30359,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30587,estado inconsistente con fecha_cierre
+CSV,id_ticket=30287,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30466,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30509,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30215,fecha inválida o con formato desconocido
+CSV,id_ticket=30065,titulo nulo/vacío
+CSV,id_ticket=30004,titulo nulo/vacío
+CSV,id_ticket=30433,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30413,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30150,fecha inválida o con formato desconocido
+CSV,id_ticket=30255,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30023,titulo nulo/vacío
+CSV,id_ticket=30515,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30085,titulo nulo/vacío
+CSV,id_ticket=30492,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30194,fecha inválida o con formato desconocido
+CSV,id_ticket=30555,estado inconsistente con fecha_cierre
+CSV,id_ticket=30400,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30576,estado inconsistente con fecha_cierre
+CSV,id_ticket=30073,titulo nulo/vacío
+CSV,id_ticket=30513,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30537,estado inconsistente con fecha_cierre
+CSV,id_ticket=30373,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30033,titulo nulo/vacío
+CSV,id_ticket=30446,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30072,titulo nulo/vacío
+CSV,id_ticket=30332,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30467,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30304,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30037,titulo nulo/vacío
+CSV,id_ticket=30524,estado inconsistente con fecha_cierre
+CSV,id_ticket=30187,fecha inválida o con formato desconocido
+CSV,id_ticket=30526,estado inconsistente con fecha_cierre
+CSV,id_ticket=30069,titulo nulo/vacío
+CSV,id_ticket=30192,fecha inválida o con formato desconocido
+CSV,id_ticket=30383,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30581,estado inconsistente con fecha_cierre
+CSV,id_ticket=30293,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30362,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30227,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30321,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30170,fecha inválida o con formato desconocido
+CSV,id_ticket=30210,fecha inválida o con formato desconocido
+CSV,id_ticket=30574,estado inconsistente con fecha_cierre
+CSV,id_ticket=30257,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30195,fecha inválida o con formato desconocido
+CSV,id_ticket=30286,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30291,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30306,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30323,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30082,titulo nulo/vacío
+CSV,id_ticket=30337,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30087,titulo nulo/vacío
+CSV,id_ticket=30325,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30525,estado inconsistente con fecha_cierre
+CSV,id_ticket=30053,titulo nulo/vacío
+CSV,id_ticket=30552,estado inconsistente con fecha_cierre
+CSV,id_ticket=30177,fecha inválida o con formato desconocido
+CSV,id_ticket=30449,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30181,fecha inválida o con formato desconocido
+CSV,id_ticket=30459,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30553,estado inconsistente con fecha_cierre
+CSV,id_ticket=30295,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30368,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30179,fecha inválida o con formato desconocido
+CSV,id_ticket=30414,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30395,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30442,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30005,titulo nulo/vacío
+CSV,id_ticket=30096,titulo nulo/vacío
+CSV,id_ticket=30077,titulo nulo/vacío
+CSV,id_ticket=30107,titulo nulo/vacío
+CSV,id_ticket=30436,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30111,titulo nulo/vacío
+CSV,id_ticket=30075,titulo nulo/vacío
+CSV,id_ticket=30090,titulo nulo/vacío
+CSV,id_ticket=30200,fecha inválida o con formato desconocido
+CSV,id_ticket=30277,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30453,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30071,titulo nulo/vacío
+CSV,id_ticket=30236,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30121,fecha inválida o con formato desconocido
+CSV,id_ticket=30064,titulo nulo/vacío
+CSV,id_ticket=30532,estado inconsistente con fecha_cierre
+CSV,id_ticket=30418,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30010,titulo nulo/vacío
+CSV,id_ticket=30448,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30235,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30276,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30504,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30185,fecha inválida o con formato desconocido
+CSV,id_ticket=30575,estado inconsistente con fecha_cierre
+CSV,id_ticket=30031,titulo nulo/vacío
+CSV,id_ticket=30243,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30507,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30544,estado inconsistente con fecha_cierre
+CSV,id_ticket=30412,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30166,fecha inválida o con formato desconocido
+CSV,id_ticket=30230,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30577,estado inconsistente con fecha_cierre
+CSV,id_ticket=30041,titulo nulo/vacío
+CSV,id_ticket=30014,titulo nulo/vacío
+CSV,id_ticket=30124,fecha inválida o con formato desconocido
+CSV,id_ticket=30342,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30125,fecha inválida o con formato desconocido
+CSV,id_ticket=30106,titulo nulo/vacío
+CSV,id_ticket=30109,titulo nulo/vacío
+CSV,id_ticket=30343,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30247,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30169,fecha inválida o con formato desconocido
+CSV,id_ticket=30330,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30238,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30086,titulo nulo/vacío
+CSV,id_ticket=30093,titulo nulo/vacío
+CSV,id_ticket=30097,titulo nulo/vacío
+CSV,id_ticket=30035,titulo nulo/vacío
+CSV,id_ticket=30331,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30135,fecha inválida o con formato desconocido
+CSV,id_ticket=30345,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30308,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30019,titulo nulo/vacío
+CSV,id_ticket=30264,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30410,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30382,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30334,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30473,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30046,titulo nulo/vacío
+CSV,id_ticket=30204,fecha inválida o con formato desconocido
+CSV,id_ticket=30231,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30206,fecha inválida o con formato desconocido
+CSV,id_ticket=30547,estado inconsistente con fecha_cierre
+CSV,id_ticket=30529,estado inconsistente con fecha_cierre
+CSV,id_ticket=30172,fecha inválida o con formato desconocido
+CSV,id_ticket=30241,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30283,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30113,titulo nulo/vacío
+CSV,id_ticket=30505,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30002,titulo nulo/vacío
+CSV,id_ticket=30309,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30117,titulo nulo/vacío
+CSV,id_ticket=30503,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30539,estado inconsistente con fecha_cierre
+CSV,id_ticket=30536,estado inconsistente con fecha_cierre
+CSV,id_ticket=30202,fecha inválida o con formato desconocido
+CSV,id_ticket=30463,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30341,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30039,titulo nulo/vacío
+CSV,id_ticket=30518,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30265,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30203,fecha inválida o con formato desconocido
+CSV,id_ticket=30519,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30233,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30421,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30020,titulo nulo/vacío
+CSV,id_ticket=30262,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30040,titulo nulo/vacío
+CSV,id_ticket=30579,estado inconsistente con fecha_cierre
+CSV,id_ticket=30222,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30502,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30456,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30443,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30056,titulo nulo/vacío
+CSV,id_ticket=30258,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30556,estado inconsistente con fecha_cierre
+CSV,id_ticket=30511,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30275,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30016,titulo nulo/vacío
+CSV,id_ticket=30496,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30176,fecha inválida o con formato desconocido
+CSV,id_ticket=30165,fecha inválida o con formato desconocido
+CSV,id_ticket=30193,fecha inválida o con formato desconocido
+CSV,id_ticket=30568,estado inconsistente con fecha_cierre
+CSV,id_ticket=30349,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30523,estado inconsistente con fecha_cierre
+CSV,id_ticket=30061,titulo nulo/vacío
+CSV,id_ticket=30305,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30063,titulo nulo/vacío
+CSV,id_ticket=30186,fecha inválida o con formato desconocido
+CSV,id_ticket=30399,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30301,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30223,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30521,estado inconsistente con fecha_cierre
+CSV,id_ticket=30080,titulo nulo/vacío
+CSV,id_ticket=30088,titulo nulo/vacío
+CSV,id_ticket=30425,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30212,fecha inválida o con formato desconocido
+CSV,id_ticket=30541,estado inconsistente con fecha_cierre
+CSV,id_ticket=30578,estado inconsistente con fecha_cierre
+CSV,id_ticket=30240,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30451,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30487,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30127,fecha inválida o con formato desconocido
+CSV,id_ticket=30163,fecha inválida o con formato desconocido
+CSV,id_ticket=30134,fecha inválida o con formato desconocido
+CSV,id_ticket=30582,estado inconsistente con fecha_cierre
+CSV,id_ticket=30280,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30355,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30350,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30558,estado inconsistente con fecha_cierre
+CSV,id_ticket=30480,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30246,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30416,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30378,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30417,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30599,estado inconsistente con fecha_cierre
+CSV,id_ticket=30557,estado inconsistente con fecha_cierre
+CSV,id_ticket=30182,fecha inválida o con formato desconocido
+CSV,id_ticket=30164,fecha inválida o con formato desconocido
+CSV,id_ticket=30512,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30012,titulo nulo/vacío
+CSV,id_ticket=30508,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30563,estado inconsistente con fecha_cierre
+CSV,id_ticket=30484,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30108,titulo nulo/vacío
+CSV,id_ticket=30430,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30441,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30439,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30156,fecha inválida o con formato desconocido
+CSV,id_ticket=30478,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30136,fecha inválida o con formato desconocido
+CSV,id_ticket=30391,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30315,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30242,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30457,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30474,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30047,titulo nulo/vacío
+CSV,id_ticket=30450,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30066,titulo nulo/vacío
+CSV,id_ticket=30311,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30326,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30534,estado inconsistente con fecha_cierre
+CSV,id_ticket=30048,titulo nulo/vacío
+CSV,id_ticket=30211,fecha inválida o con formato desconocido
+CSV,id_ticket=30397,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30100,titulo nulo/vacío
+CSV,id_ticket=30550,estado inconsistente con fecha_cierre
+CSV,id_ticket=30455,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30191,fecha inválida o con formato desconocido
+CSV,id_ticket=30114,titulo nulo/vacío
+CSV,id_ticket=30017,titulo nulo/vacío
+CSV,id_ticket=30468,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30028,titulo nulo/vacío
+CSV,id_ticket=30419,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30099,titulo nulo/vacío
+CSV,id_ticket=30101,titulo nulo/vacío
+CSV,id_ticket=30133,fecha inválida o con formato desconocido
+CSV,id_ticket=30234,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30376,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30437,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30361,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30098,titulo nulo/vacío
+CSV,id_ticket=30594,estado inconsistente con fecha_cierre
+CSV,id_ticket=30533,estado inconsistente con fecha_cierre
+CSV,id_ticket=30298,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30152,fecha inválida o con formato desconocido
+CSV,id_ticket=30510,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30569,estado inconsistente con fecha_cierre
+CSV,id_ticket=30475,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30384,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30104,titulo nulo/vacío
+CSV,id_ticket=30566,estado inconsistente con fecha_cierre
+CSV,id_ticket=30520,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30479,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30260,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30155,fecha inválida o con formato desconocido
+CSV,id_ticket=30339,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30244,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30591,estado inconsistente con fecha_cierre
+CSV,id_ticket=30266,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30062,titulo nulo/vacío
+CSV,id_ticket=30079,titulo nulo/vacío
+CSV,id_ticket=30272,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30393,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30551,estado inconsistente con fecha_cierre
+CSV,id_ticket=30149,fecha inválida o con formato desconocido
+CSV,id_ticket=30196,fecha inválida o con formato desconocido
+CSV,id_ticket=30367,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30123,fecha inválida o con formato desconocido
+CSV,id_ticket=30422,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30593,estado inconsistente con fecha_cierre
+CSV,id_ticket=30327,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30078,titulo nulo/vacío
+CSV,id_ticket=30160,fecha inválida o con formato desconocido
+CSV,id_ticket=30095,titulo nulo/vacío
+CSV,id_ticket=30011,titulo nulo/vacío
+CSV,id_ticket=30471,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30531,estado inconsistente con fecha_cierre
+CSV,id_ticket=30207,fecha inválida o con formato desconocido
+CSV,id_ticket=30128,fecha inválida o con formato desconocido
+CSV,id_ticket=30517,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30340,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30132,fecha inválida o con formato desconocido
+CSV,id_ticket=30429,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30213,fecha inválida o con formato desconocido
+CSV,id_ticket=30270,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30402,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30151,fecha inválida o con formato desconocido
+CSV,id_ticket=30570,estado inconsistente con fecha_cierre
+CSV,id_ticket=30445,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30237,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30565,estado inconsistente con fecha_cierre
+CSV,id_ticket=30546,estado inconsistente con fecha_cierre
+CSV,id_ticket=30153,fecha inválida o con formato desconocido
+CSV,id_ticket=30562,estado inconsistente con fecha_cierre
+CSV,id_ticket=30216,fecha inválida o con formato desconocido
+CSV,id_ticket=30374,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30120,titulo nulo/vacío
+CSV,id_ticket=30103,titulo nulo/vacío
+CSV,id_ticket=30310,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30221,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30353,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30516,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30356,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30567,estado inconsistente con fecha_cierre
+CSV,id_ticket=30351,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30224,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30590,estado inconsistente con fecha_cierre
+CSV,id_ticket=30001,titulo nulo/vacío
+CSV,id_ticket=30545,estado inconsistente con fecha_cierre
+CSV,id_ticket=30488,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30239,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30054,titulo nulo/vacío
+CSV,id_ticket=30060,titulo nulo/vacío
+CSV,id_ticket=30226,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30089,titulo nulo/vacío
+CSV,id_ticket=30110,titulo nulo/vacío
+CSV,id_ticket=30366,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30067,titulo nulo/vacío
+CSV,id_ticket=30379,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30307,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30138,fecha inválida o con formato desconocido
+CSV,id_ticket=30131,fecha inválida o con formato desconocido
+CSV,id_ticket=30313,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30174,fecha inválida o con formato desconocido
+CSV,id_ticket=30225,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30372,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30027,titulo nulo/vacío
+CSV,id_ticket=30431,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30173,fecha inválida o con formato desconocido
+CSV,id_ticket=30058,titulo nulo/vacío
+CSV,id_ticket=30300,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30489,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30454,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30469,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30140,fecha inválida o con formato desconocido
+CSV,id_ticket=30482,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30279,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30303,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30038,titulo nulo/vacío
+CSV,id_ticket=30044,titulo nulo/vacío
+CSV,id_ticket=30178,fecha inválida o con formato desconocido
+CSV,id_ticket=30122,fecha inválida o con formato desconocido
+CSV,id_ticket=30034,titulo nulo/vacío
+CSV,id_ticket=30314,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30145,fecha inválida o con formato desconocido
+CSV,id_ticket=30336,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30598,estado inconsistente con fecha_cierre
+CSV,id_ticket=30388,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30050,titulo nulo/vacío
+CSV,id_ticket=30115,titulo nulo/vacío
+CSV,id_ticket=30527,estado inconsistente con fecha_cierre
+CSV,id_ticket=30420,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30059,titulo nulo/vacío
+CSV,id_ticket=30390,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30588,estado inconsistente con fecha_cierre
+CSV,id_ticket=30319,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30092,titulo nulo/vacío
+CSV,id_ticket=30299,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30423,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30148,fecha inválida o con formato desconocido
+CSV,id_ticket=30162,fecha inválida o con formato desconocido
+CSV,id_ticket=30407,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30273,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30013,titulo nulo/vacío
+CSV,id_ticket=30018,titulo nulo/vacío
+CSV,id_ticket=30116,titulo nulo/vacío
+CSV,id_ticket=30249,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30490,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30022,titulo nulo/vacío
+CSV,id_ticket=30409,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30549,estado inconsistente con fecha_cierre
+CSV,id_ticket=30076,titulo nulo/vacío
+CSV,id_ticket=30317,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30415,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30476,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30074,titulo nulo/vacío
+CSV,id_ticket=30352,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30043,titulo nulo/vacío
+CSV,id_ticket=30542,estado inconsistente con fecha_cierre
+CSV,id_ticket=30377,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30220,fecha inválida o con formato desconocido
+CSV,id_ticket=30561,estado inconsistente con fecha_cierre
+CSV,id_ticket=30401,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30584,estado inconsistente con fecha_cierre
+CSV,id_ticket=30141,fecha inválida o con formato desconocido
+CSV,id_ticket=30032,titulo nulo/vacío
+CSV,id_ticket=30491,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30360,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30252,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30324,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30528,estado inconsistente con fecha_cierre
+CSV,id_ticket=30535,estado inconsistente con fecha_cierre
+CSV,id_ticket=30589,estado inconsistente con fecha_cierre
+CSV,id_ticket=30184,fecha inválida o con formato desconocido
+CSV,id_ticket=30049,titulo nulo/vacío
+CSV,id_ticket=30139,fecha inválida o con formato desconocido
+CSV,id_ticket=30209,fecha inválida o con formato desconocido
+CSV,id_ticket=30389,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30147,fecha inválida o con formato desconocido
+CSV,id_ticket=30427,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30021,titulo nulo/vacío
+CSV,id_ticket=30318,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30030,titulo nulo/vacío
+CSV,id_ticket=30354,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30481,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30370,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30105,titulo nulo/vacío
+CSV,id_ticket=30183,fecha inválida o con formato desconocido
+CSV,id_ticket=30026,titulo nulo/vacío
+CSV,id_ticket=30214,fecha inválida o con formato desconocido
+CSV,id_ticket=30375,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30029,titulo nulo/vacío
+CSV,id_ticket=30288,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30583,estado inconsistente con fecha_cierre
+CSV,id_ticket=30290,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30269,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30335,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30009,titulo nulo/vacío
+CSV,id_ticket=30432,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30548,estado inconsistente con fecha_cierre
+CSV,id_ticket=30596,estado inconsistente con fecha_cierre
+CSV,id_ticket=30358,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30253,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30161,fecha inválida o con formato desconocido
+CSV,id_ticket=30585,estado inconsistente con fecha_cierre
+CSV,id_ticket=30219,fecha inválida o con formato desconocido
+CSV,id_ticket=30380,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30302,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30477,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30289,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30573,estado inconsistente con fecha_cierre
+CSV,id_ticket=30592,estado inconsistente con fecha_cierre
+CSV,id_ticket=30501,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30392,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30452,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30438,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30142,fecha inválida o con formato desconocido
+CSV,id_ticket=30346,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30560,estado inconsistente con fecha_cierre
+CSV,id_ticket=30248,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30328,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30554,estado inconsistente con fecha_cierre
+CSV,id_ticket=30386,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30070,titulo nulo/vacío
+CSV,id_ticket=30157,fecha inválida o con formato desconocido
+CSV,id_ticket=30498,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30175,fecha inválida o con formato desconocido
+CSV,id_ticket=30530,estado inconsistente con fecha_cierre
+CSV,id_ticket=30365,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30499,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30522,estado inconsistente con fecha_cierre
+CSV,id_ticket=30538,estado inconsistente con fecha_cierre
+CSV,id_ticket=30357,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30102,titulo nulo/vacío
+CSV,id_ticket=30435,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30158,fecha inválida o con formato desconocido
+CSV,id_ticket=30595,estado inconsistente con fecha_cierre
+CSV,id_ticket=30267,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30500,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30494,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30403,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30094,titulo nulo/vacío
+CSV,id_ticket=30381,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30007,titulo nulo/vacío
+CSV,id_ticket=30126,fecha inválida o con formato desconocido
+CSV,id_ticket=30201,fecha inválida o con formato desconocido
+CSV,id_ticket=30284,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30385,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30440,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30444,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30143,fecha inválida o con formato desconocido
+CSV,id_ticket=30218,fecha inválida o con formato desconocido
+CSV,id_ticket=30084,titulo nulo/vacío
+CSV,id_ticket=30285,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30464,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30369,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30580,estado inconsistente con fecha_cierre
+CSV,id_ticket=30259,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30338,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30312,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30137,fecha inválida o con formato desconocido
+CSV,id_ticket=30461,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30394,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30091,titulo nulo/vacío
+CSV,id_ticket=30081,titulo nulo/vacío
+CSV,id_ticket=30333,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30294,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30600,estado inconsistente con fecha_cierre
+CSV,id_ticket=30572,estado inconsistente con fecha_cierre
+CSV,id_ticket=30316,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30428,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30348,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30347,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30387,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30112,titulo nulo/vacío
+CSV,id_ticket=30404,integridad referencial: repositorio inexistente (org-fantasma/proyecto-x)
+CSV,id_ticket=30447,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30297,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30171,fecha inválida o con formato desconocido
+CSV,id_ticket=30281,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30405,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30159,fecha inválida o con formato desconocido
+CSV,id_ticket=30167,fecha inválida o con formato desconocido
+CSV,id_ticket=30426,integridad referencial: repositorio inexistente (desconocido/repo)
+CSV,id_ticket=30363,horas_estimadas inválidas (no numérico o <= 0)
+CSV,id_ticket=30208,fecha inválida o con formato desconocido
+CSV,id_ticket=30408,integridad referencial: repositorio inexistente (vacío)
+CSV,id_ticket=30472,integridad referencial: desarrollador inexistente (jdoe0)
+CSV,id_ticket=30465,integridad referencial: desarrollador inexistente (fantasma99)
+CSV,id_ticket=30118,titulo nulo/vacío
+CSV,id_ticket=30278,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30543,estado inconsistente con fecha_cierre
+CSV,id_ticket=30146,fecha inválida o con formato desconocido
+CSV,id_ticket=30271,fecha_cierre anterior a fecha_creacion
+CSV,id_ticket=30514,integridad referencial: desarrollador inexistente (usuario_no_existe)
+CSV,id_ticket=30586,estado inconsistente con fecha_cierre
+CSV,id_ticket=30025,titulo nulo/vacío
+CSV,id_ticket=30130,fecha inválida o con formato desconocido
+CSV,id_ticket=30003,titulo nulo/vacío
+CSV,id_ticket=30190,fecha inválida o con formato desconocido
+CSV,id_ticket=30188,fecha inválida o con formato desconocido
+CSV,id_ticket=30180,fecha inválida o con formato desconocido

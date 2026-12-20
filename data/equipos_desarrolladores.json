@@ -1,0 +1,450 @@
+{
+ "generado": "2026-12",
+ "origen": "sintético",
+ "equipos": [
+  {
+   "equipo": "Backend",
+   "area": "Servicios",
+   "miembros": [
+    {
+     "usuario": "lvera65",
+     "nombre": "Lucía Vera",
+     "email": "lvera65@devops-ec.example.com",
+     "pais": "España"
+    },
+    {
+     "usuario": "gvera27",
+     "nombre": "Gabriela Vera",
+     "email": "gvera27@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "szambrano60",
+     "nombre": "Sofía Zambrano",
+     "email": "szambrano60@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "csalazar7",
+     "nombre": "Camila Salazar",
+     "email": "csalazar7@devops-ec.example.com",
+     "pais": "AR"
+    },
+    {
+     "usuario": "dnaranjo83",
+     "nombre": "Daniela Naranjo",
+     "email": "dnaranjo83@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "gaymacana72",
+     "nombre": "Gabriela Aymacana",
+     "email": "gaymacana72@devops-ec.example.com",
+     "pais": "AR"
+    },
+    {
+     "usuario": "daymacana19",
+     "nombre": "Diego Aymacana",
+     "email": "daymacana19@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "schavez99",
+     "nombre": "Santiago Chávez",
+     "email": "schavez99@devops-ec.example.com",
+     "pais": "CL"
+    },
+    {
+     "usuario": "cquillupangui26",
+     "nombre": "Carlos Quillupangui",
+     "email": "cquillupangui26@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "squillupangui27",
+     "nombre": "Santiago Quillupangui",
+     "email": "squillupangui27@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "sinemail0",
+     "nombre": "Sin Correo 0",
+     "email": null,
+     "pais": "EC"
+    }
+   ]
+  },
+  {
+   "equipo": "FRONTEND ",
+   "area": "Experiencia de usuario",
+   "miembros": [
+    {
+     "usuario": "lcedeno77",
+     "nombre": "Lucía Cedeño",
+     "email": "lcedeno77@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "lzambrano46",
+     "nombre": "Luis Zambrano",
+     "email": "lzambrano46@devops-ec.example.com",
+     "pais": "CL"
+    },
+    {
+     "usuario": "jreinoso75",
+     "nombre": "José Reinoso",
+     "email": "jreinoso75@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "pandrade92",
+     "nombre": "Pablo Andrade",
+     "email": "pandrade92@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "greinoso56",
+     "nombre": "Gabriela Reinoso",
+     "email": "greinoso56@devops-ec.example.com",
+     "pais": "CO"
+    },
+    {
+     "usuario": "mmacias41",
+     "nombre": "María Macías",
+     "email": "mmacias41@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "acevallos1",
+     "nombre": "Andrés Cevallos",
+     "email": "acevallos1@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "gsalazar70",
+     "nombre": "Gabriela Salazar",
+     "email": "gsalazar70@devops-ec.example.com",
+     "pais": "CO"
+    },
+    {
+     "usuario": "aandrade50",
+     "nombre": "Andrés Andrade",
+     "email": "aandrade50@devops-ec.example.com",
+     "pais": "EC"
+    },
+    {
+     "usuario": "fvera59",
+     "nombre": "Fernanda Vera",
+     "email": "fvera59@devops-ec.example.com",
+     "pais": "España"
+    },
+    {
+     "usuario": "sinemail1",
+     "nombre": "Sin Correo 1",
+     "email": null,
+     "pais": "EC"
+    },
+    {
+     "usuario": "lvera65",
+     "nombre": "Lucía Vera",
+     "email": "lvera65@devops-ec.example.com",
+     "pais": "ES"
+    }
+   ]
+  },
+  {
+   "equipo": "DevOps",
+   "area": "Infraestructura",
+   "miembros": [
+    {
+     "usuario": "naymacana74",
+     "nombre": "Natalia Aymacana",
+     "email": "naymacana74@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "jquillupangui82",
+     "nombre": "Jorge Quillupangui",
+     "email": "jquillupangui82@devops-ec.example.com",
+     "pais": "EC"
+    },
+    {
+     "usuario": "gandrade55",
+     "nombre": "Gabriela Andrade",
+     "email": "gandrade55@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "pmora19",
+     "nombre": "Paula Mora",
+     "email": "pmora19@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "dtorres2",
+     "nombre": "Daniela Torres",
+     "email": "dtorres2@devops-ec.example.com",
+     "pais": "EC"
+    },
+    {
+     "usuario": "lloor89",
+     "nombre": "Lucía Loor",
+     "email": "lloor89@devops-ec.example.com",
+     "pais": "AR"
+    },
+    {
+     "usuario": "snaranjo11",
+     "nombre": "Santiago Naranjo",
+     "email": "snaranjo11@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "gchavez17",
+     "nombre": "Gabriela Chávez",
+     "email": "gchavez17@devops-ec.example.com",
+     "pais": "España"
+    },
+    {
+     "usuario": "mzambrano83",
+     "nombre": "María Zambrano",
+     "email": "mzambrano83@devops-ec.example.com",
+     "pais": "PE"
+    },
+    {
+     "usuario": "ccevallos71",
+     "nombre": "Camila Cevallos",
+     "email": "ccevallos71@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "sinemail2",
+     "nombre": "Sin Correo 2",
+     "email": null,
+     "pais": "EC"
+    },
+    {
+     "usuario": "mailmalo0",
+     "nombre": "Correo Malo 0",
+     "email": "correo-invalido-0",
+     "pais": "CO"
+    },
+    {
+     "usuario": "lzambrano46",
+     "nombre": "Luis Zambrano",
+     "email": "lzambrano46@devops-ec.example.com",
+     "pais": "CL"
+    }
+   ]
+  },
+  {
+   "equipo": "QA",
+   "area": "Calidad",
+   "miembros": [
+    {
+     "usuario": "gchavez57",
+     "nombre": "Gabriela Chávez",
+     "email": "gchavez57@devops-ec.example.com",
+     "pais": "CO"
+    },
+    {
+     "usuario": "mcevallos72",
+     "nombre": "Mateo Cevallos",
+     "email": "mcevallos72@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "fmora51",
+     "nombre": "Fernanda Mora",
+     "email": "fmora51@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "candrade81",
+     "nombre": "Camila Andrade",
+     "email": "candrade81@devops-ec.example.com",
+     "pais": "AR"
+    },
+    {
+     "usuario": "cvillacis59",
+     "nombre": "Carlos Villacís",
+     "email": "cvillacis59@devops-ec.example.com",
+     "pais": "CL"
+    },
+    {
+     "usuario": "ptorres58",
+     "nombre": "Pablo Torres",
+     "email": "ptorres58@devops-ec.example.com",
+     "pais": "Colombia"
+    },
+    {
+     "usuario": "dcedeno16",
+     "nombre": "Diego Cedeño",
+     "email": "dcedeno16@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "pmacias11",
+     "nombre": "Pablo Macías",
+     "email": "pmacias11@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "agomez66",
+     "nombre": "Andrés Gómez",
+     "email": "agomez66@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "mmejia83",
+     "nombre": "María Mejía",
+     "email": "mmejia83@devops-ec.example.com",
+     "pais": "CO"
+    },
+    {
+     "usuario": "mailmalo1",
+     "nombre": "Correo Malo 1",
+     "email": "correo-invalido-1",
+     "pais": "CO"
+    },
+    {
+     "usuario": "gandrade55",
+     "nombre": "Gabriela Andrade",
+     "email": "gandrade55@devops-ec.example.com",
+     "pais": "ES"
+    }
+   ]
+  },
+  {
+   "equipo": "DATOS ",
+   "area": "Analítica",
+   "miembros": [
+    {
+     "usuario": "avillacis11",
+     "nombre": "Andrés Villacís",
+     "email": "avillacis11@devops-ec.example.com",
+     "pais": "EC"
+    },
+    {
+     "usuario": "dmacias59",
+     "nombre": "Daniela Macías",
+     "email": "dmacias59@devops-ec.example.com",
+     "pais": "CO"
+    },
+    {
+     "usuario": "laymacana73",
+     "nombre": "Luis Aymacana",
+     "email": "laymacana73@devops-ec.example.com",
+     "pais": "MX"
+    },
+    {
+     "usuario": "fmora92",
+     "nombre": "Felipe Mora",
+     "email": "fmora92@devops-ec.example.com",
+     "pais": "España"
+    },
+    {
+     "usuario": "pmora47",
+     "nombre": "Pablo Mora",
+     "email": "pmora47@devops-ec.example.com",
+     "pais": "CO"
+    },
+    {
+     "usuario": "pmora9",
+     "nombre": "Paula Mora",
+     "email": "pmora9@devops-ec.example.com",
+     "pais": "AR"
+    },
+    {
+     "usuario": "mnaranjo35",
+     "nombre": "María Naranjo",
+     "email": "mnaranjo35@devops-ec.example.com",
+     "pais": "AR"
+    },
+    {
+     "usuario": "vsalazar76",
+     "nombre": "Valeria Salazar",
+     "email": "vsalazar76@devops-ec.example.com",
+     "pais": "PE"
+    },
+    {
+     "usuario": "mmacias58",
+     "nombre": "Mateo Macías",
+     "email": "mmacias58@devops-ec.example.com",
+     "pais": "PE"
+    },
+    {
+     "usuario": "mnaranjo7",
+     "nombre": "María Naranjo",
+     "email": "mnaranjo7@devops-ec.example.com",
+     "pais": "MX"
+    }
+   ]
+  },
+  {
+   "equipo": "Seguridad",
+   "area": "Ciberseguridad",
+   "miembros": [
+    {
+     "usuario": "dandrade58",
+     "nombre": "Daniela Andrade",
+     "email": "dandrade58@devops-ec.example.com",
+     "pais": "EC"
+    },
+    {
+     "usuario": "smacias4",
+     "nombre": "Santiago Macías",
+     "email": "smacias4@devops-ec.example.com",
+     "pais": "Chile"
+    },
+    {
+     "usuario": "pquillupangui4",
+     "nombre": "Pablo Quillupangui",
+     "email": "pquillupangui4@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "lnaranjo52",
+     "nombre": "Luis Naranjo",
+     "email": "lnaranjo52@devops-ec.example.com",
+     "pais": "AR"
+    },
+    {
+     "usuario": "lmora60",
+     "nombre": "Luis Mora",
+     "email": "lmora60@devops-ec.example.com",
+     "pais": "ES"
+    },
+    {
+     "usuario": "lmora48",
+     "nombre": "Luis Mora",
+     "email": "lmora48@devops-ec.example.com",
+     "pais": "EC"
+    },
+    {
+     "usuario": "ssalazar1",
+     "nombre": "Sofía Salazar",
+     "email": "ssalazar1@devops-ec.example.com",
+     "pais": "PE"
+    },
+    {
+     "usuario": "paymacana50",
+     "nombre": "Pablo Aymacana",
+     "email": "paymacana50@devops-ec.example.com",
+     "pais": "CL"
+    },
+    {
+     "usuario": "svillacis22",
+     "nombre": "Santiago Villacís",
+     "email": "svillacis22@devops-ec.example.com",
+     "pais": "CO"
+    },
+    {
+     "usuario": "dmora92",
+     "nombre": "Diego Mora",
+     "email": "dmora92@devops-ec.example.com",
+     "pais": "AR"
+    }
+   ]
+  }
+ ]
+}

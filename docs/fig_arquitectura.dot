@@ -1,0 +1,15 @@
+digraph A { rankdir=TB; nodesep=0.25; ranksep=0.45;
+node[shape=box style="rounded,filled" fontname="Helvetica" fontsize=12 margin="0.1,0.06"]; edge[fontname="Helvetica" fontsize=10 color="#444444"];
+csv [label="CSV\ntickets.csv\n30 810 filas" fillcolor="#FFF2CC"];
+json [label="JSON\nequipos_\ndesarrolladores.json" fillcolor="#FFF2CC"];
+api [label="API GitHub REST\n/orgs/pallets/repos\n16 repositorios" fillcolor="#FFF2CC"];
+ex [label="1. EXTRACT\nlectura + reintentos\n(snapshot de respaldo)" fillcolor="#DDEBF7"];
+tr [label="2. TRANSFORM\nlimpieza · duplicados\nintegridad referencial" fillcolor="#DDEBF7"];
+ld [label="3. LOAD\nBEGIN · COMMIT\nROLLBACK" fillcolor="#DDEBF7"];
+qr [label="Cuarentena\nde rechazos\n(CSV + etl_rechazo)" fillcolor="#F8CBAD"];
+db [label="MySQL 8.0\nsbd_lab2\n5 tablas + 2 de control" shape=cylinder fillcolor="#E2EFDA"];
+ap [label="API REST FastAPI\n7 endpoints\nconsultas parametrizadas" fillcolor="#FCE4D6"];
+cl [label="Clientes\nPostman · pytest\nSwagger UI" fillcolor="#EDEDED"];
+{rank=same; csv; json; api;} {rank=same; ex; tr; ld;} {rank=same; qr; db; ap;}
+csv -> ex; json -> ex; api -> ex; ex -> tr; tr -> ld; tr -> qr [style=dashed]; ld -> db; db -> ap [dir=both label=" SQL "]; ap -> cl [dir=both label=" HTTP/JSON "];
+}

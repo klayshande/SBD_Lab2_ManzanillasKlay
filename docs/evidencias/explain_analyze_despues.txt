@@ -1,0 +1,31 @@
+### S1 listado filtrado (estado+prioridad+rango de fechas)  [despues]
+-> Limit: 20 row(s)  (cost=522 rows=20) (actual time=0.209..0.245 rows=20 loops=1)
+    -> Nested loop inner join  (cost=522 rows=454) (actual time=0.208..0.243 rows=20 loops=1)
+        -> Nested loop inner join  (cost=363 rows=454) (actual time=0.204..0.224 rows=20 loops=1)
+            -> Index range scan on t using idx_ticket_estado_prioridad_fecha over (estado = 'ABIERTO' AND prioridad = 'ALTA' AND '2026-01-01' <= fecha_creacion <= '2026-11-30') (reverse), with index condition: ((t.estado = 'ABIERTO') and (t.prioridad = 'ALTA') and (t.fecha_creacion >= DATE'2026-01-01') and (t.fecha_creacion <= DATE'2026-11-30'))  (cost=205 rows=454) (actual time=0.194..0.198 rows=20 loops=1)
+            -> Single-row index lookup on r using PRIMARY (id_repositorio=t.id_repositorio)  (cost=0.25 rows=1) (actual time=0.00107..0.00109 rows=1 loops=20)
+        -> Single-row index lookup on d using PRIMARY (id_desarrollador=t.id_desarrollador)  (cost=0.25 rows=1) (actual time=780e-6..802e-6 rows=1 loops=20)
+
+
+### S2 reporte analítico (JOIN + GROUP BY, estado CERRADO, año 2025)  [despues]
+-> Sort: total_tickets DESC  (actual time=11.7..11.7 rows=6 loops=1)
+    -> Table scan on <temporary>  (actual time=11.7..11.7 rows=6 loops=1)
+        -> Aggregate using temporary table  (actual time=11.7..11.7 rows=6 loops=1)
+            -> Nested loop inner join  (cost=5095 rows=4066) (actual time=0.0783..8.63 rows=4066 loops=1)
+                -> Nested loop inner join  (cost=3672 rows=4066) (actual time=0.074..6.99 rows=4066 loops=1)
+                    -> Nested loop inner join  (cost=2249 rows=4066) (actual time=0.0706..4.63 rows=4066 loops=1)
+                        -> Filter: ((t.estado = 'CERRADO') and (t.fecha_creacion >= DATE'2025-01-01') and (t.fecha_creacion <= DATE'2025-12-31'))  (cost=825 rows=4066) (actual time=0.0628..1.85 rows=4066 loops=1)
+                            -> Covering index range scan on t using idx_ticket_reporte over (estado = 'CERRADO' AND '2025-01-01' <= fecha_creacion <= '2025-12-31')  (cost=825 rows=4066) (actual time=0.0607..1.19 rows=4066 loops=1)
+                        -> Single-row covering index lookup on r using PRIMARY (id_repositorio=t.id_repositorio)  (cost=0.25 rows=1) (actual time=524e-6..545e-6 rows=1 loops=4066)
+                    -> Single-row index lookup on d using PRIMARY (id_desarrollador=t.id_desarrollador)  (cost=0.25 rows=1) (actual time=429e-6..450e-6 rows=1 loops=4066)
+                -> Single-row index lookup on e using PRIMARY (id_equipo=d.id_equipo)  (cost=0.25 rows=1) (actual time=253e-6..275e-6 rows=1 loops=4066)
+
+
+### S3 listado por rango de fechas (noviembre 2026)  [despues]
+-> Limit: 20 row(s)  (cost=957 rows=20) (actual time=0.272..0.303 rows=20 loops=1)
+    -> Nested loop inner join  (cost=957 rows=832) (actual time=0.27..0.301 rows=20 loops=1)
+        -> Nested loop inner join  (cost=666 rows=832) (actual time=0.267..0.284 rows=20 loops=1)
+            -> Index range scan on t using idx_ticket_fecha_creacion over ('2026-11-01' <= fecha_creacion <= '2026-11-30') (reverse), with index condition: ((t.fecha_creacion >= DATE'2026-11-01') and (t.fecha_creacion <= DATE'2026-11-30'))  (cost=375 rows=832) (actual time=0.258..0.261 rows=20 loops=1)
+            -> Single-row index lookup on r using PRIMARY (id_repositorio=t.id_repositorio)  (cost=0.25 rows=1) (actual time=922e-6..942e-6 rows=1 loops=20)
+        -> Single-row index lookup on d using PRIMARY (id_desarrollador=t.id_desarrollador)  (cost=0.25 rows=1) (actual time=680e-6..702e-6 rows=1 loops=20)
+

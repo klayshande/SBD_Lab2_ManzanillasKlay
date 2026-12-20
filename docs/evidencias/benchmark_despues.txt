@@ -1,0 +1,3 @@
+despues  | S1 listado filtrado (estado+prioridad+rango de fechas)     | EXPLAIN ANALYZE raíz=    0.24 ms | latencia HTTP media=   4.45 ms  mediana=   4.38  p95=   4.90
+despues  | S2 reporte analítico (JOIN + GROUP BY, estado CERRADO, año | EXPLAIN ANALYZE raíz=   11.70 ms | latencia HTTP media=  11.97 ms  mediana=  11.66  p95=  13.08
+despues  | S3 listado por rango de fechas (noviembre 2026)            | EXPLAIN ANALYZE raíz=    0.30 ms | latencia HTTP media=   4.76 ms  mediana=   4.66  p95=   5.21

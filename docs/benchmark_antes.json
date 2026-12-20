@@ -1,0 +1,32 @@
+{
+ "fase": "antes",
+ "filas_ticket": 30000,
+ "indices_ticket": [
+  "PRIMARY",
+  "fk_ticket_desarrollador",
+  "fk_ticket_repositorio"
+ ],
+ "escenarios": {
+  "S1 listado filtrado (estado+prioridad+rango de fechas)": {
+   "explain_ms": 9.84,
+   "media_ms": 19.34,
+   "mediana_ms": 19.19,
+   "p95_ms": 21.05,
+   "plan": "-> Limit: 20 row(s)  (cost=9672 rows=20) (actual time=9.8..9.84 rows=20 loops=1)\n    -> Nested loop inner join  (cost=9672 rows=31633) (actual time=9.8..9.84 rows=20 loops=1)\n        -> Nested loop inner join  (cost=6454 rows=31633) (actual time=9.8..9.82 rows=20 loops=1)\n            -> Sort: t.fecha_creacion DESC, t.id_ticket DESC  (cost=3236 rows=31633) (actual time=9.78..9.78 rows=20 loops=1)\n                -> Filter: ((t.estado = 'ABIERTO') and (t.prioridad = 'ALTA') and (t.fecha_creacion >= DATE'2026-01-01') and (t.fecha_creacion <= DATE'2026-11-30'))  (cost=3236 rows=31633) (actual time=0.0767..9.68 rows=454 loops=1)\n                    -> Table scan on t  (cost=3236 rows=31633) (actual time=0.0556..7.66 rows=30000 loops=1)\n            -> Single-row index lookup on r using PRIMARY (id_repositorio=t.id_repositorio)  (cost=0.25 rows=1) (actual time=0.00136..0.00138 rows=1 loops=20)\n        -> Single-row index lookup on d using PRIMARY (id_desarrollador=t.id_desarrollador)  (cost=0.25 rows=1) (actual time=946e-6..968e-6 rows=1 loops=20)\n"
+  },
+  "S2 reporte analítico (JOIN + GROUP BY, estado CERRADO, año 2025)": {
+   "explain_ms": 21.0,
+   "media_ms": 20.89,
+   "mediana_ms": 20.77,
+   "p95_ms": 22.18,
+   "plan": "-> Sort: total_tickets DESC  (actual time=21..21 rows=6 loops=1)\n    -> Table scan on <temporary>  (actual time=20.9..20.9 rows=6 loops=1)\n        -> Aggregate using temporary table  (actual time=20.9..20.9 rows=6 loops=1)\n            -> Nested loop inner join  (cost=4158 rows=879) (actual time=0.157..17.7 rows=4066 loops=1)\n                -> Nested loop inner join  (cost=3851 rows=879) (actual time=0.151..15.5 rows=4066 loops=1)\n                    -> Nested loop inner join  (cost=3543 rows=879) (actual time=0.146..13 rows=4066 loops=1)\n                        -> Filter: ((t.estado = 'CERRADO') and (t.fecha_creacion >= DATE'2025-01-01') and (t.fecha_creacion <= DATE'2025-12-31'))  (cost=3236 rows=879) (actual time=0.0692..10.1 rows=4066 loops=1)\n                            -> Table scan on t  (cost=3236 rows=31633) (actual time=0.0655..7.25 rows=30000 loops=1)\n                        -> Single-row covering index lookup on r using PRIMARY (id_repositorio=t.id_repositorio)  (cost=0.25 rows=1) (actual time=551e-6..573e-6 rows=1 loops=4066)\n                    -> Single-row index lookup on d using PRIMARY (id_desarrollador=t.id_desarrollador)  (cost=0.25 rows=1) (actual time=458e-6..480e-6 rows=1 loops=4066)\n                -> Single-row index lookup on e using PRIMARY (id_equipo=d.id_equipo)  (cost=0.25 rows=1) (actual time=366e-6..391e-6 rows=1 loops=4066)\n"
+  },
+  "S3 listado por rango de fechas (noviembre 2026)": {
+   "explain_ms": 9.24,
+   "media_ms": 17.6,
+   "mediana_ms": 17.41,
+   "p95_ms": 18.47,
+   "plan": "-> Limit: 20 row(s)  (cost=11319 rows=20) (actual time=9.21..9.24 rows=20 loops=1)\n    -> Nested loop inner join  (cost=11319 rows=31633) (actual time=9.21..9.23 rows=20 loops=1)\n        -> Nested loop inner join  (cost=7277 rows=31633) (actual time=9.2..9.22 rows=20 loops=1)\n            -> Sort: t.fecha_creacion DESC, t.id_ticket DESC  (cost=3236 rows=31633) (actual time=9.19..9.19 rows=20 loops=1)\n                -> Filter: ((t.fecha_creacion >= DATE'2026-11-01') and (t.fecha_creacion <= DATE'2026-11-30'))  (cost=3236 rows=31633) (actual time=0.0766..9 rows=832 loops=1)\n                    -> Table scan on t  (cost=3236 rows=31633) (actual time=0.0706..7.53 rows=30000 loops=1)\n            -> Single-row index lookup on r using PRIMARY (id_repositorio=t.id_repositorio)  (cost=0.25 rows=1) (actual time=0.00117..0.00119 rows=1 loops=20)\n        -> Single-row index lookup on d using PRIMARY (id_desarrollador=t.id_desarrollador)  (cost=0.25 rows=1) (actual time=652e-6..674e-6 rows=1 loops=20)\n"
+  }
+ }
+}

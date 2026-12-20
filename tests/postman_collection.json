@@ -1,0 +1,656 @@
+{
+  "info": {
+    "name": "SBD Lab2 - API de tickets",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    }
+  ],
+  "item": [
+    {
+      "name": "00 Health",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/health",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "health"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"200 OK\", () => pm.response.to.have.status(200));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "01 GET /tickets (paginado y filtrado)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets?page=1&page_size=5&estado=ABIERTO&prioridad=ALTA",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets"
+          ],
+          "query": [
+            {
+              "key": "page",
+              "value": "1"
+            },
+            {
+              "key": "page_size",
+              "value": "5"
+            },
+            {
+              "key": "estado",
+              "value": "ABIERTO"
+            },
+            {
+              "key": "prioridad",
+              "value": "ALTA"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"200 OK\", () => pm.response.to.have.status(200));",
+              "const j = pm.response.json();",
+              "pm.test(\"paginación y filtros\", () => { pm.expect(j.items.length).to.be.at.most(5); j.items.forEach(x => pm.expect(x.estado).to.eql(\"ABIERTO\")); });",
+              "pm.collectionVariables.set(\"ticket_id\", j.items[0].id_ticket); pm.collectionVariables.set(\"id_repositorio\", j.items[0].id_repositorio); pm.collectionVariables.set(\"id_desarrollador\", j.items[0].id_desarrollador);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "02 GET /tickets/{id} (200)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets/{{ticket_id}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets",
+            "{{ticket_id}}"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"200 OK\", () => pm.response.to.have.status(200));",
+              "pm.test(\"trae el ticket pedido\", () => pm.expect(pm.response.json().id_ticket).to.eql(parseInt(pm.collectionVariables.get(\"ticket_id\"))));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "03 GET /tickets/{id} inexistente (404)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets/99999999",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets",
+            "99999999"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"404 Not Found\", () => pm.response.to.have.status(404));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "04 GET /reportes/carga-equipos (JOIN + agregaciones)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/reportes/carga-equipos?estado=CERRADO&desde=2025-01-01&hasta=2025-12-31",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "reportes",
+            "carga-equipos"
+          ],
+          "query": [
+            {
+              "key": "estado",
+              "value": "CERRADO"
+            },
+            {
+              "key": "desde",
+              "value": "2025-01-01"
+            },
+            {
+              "key": "hasta",
+              "value": "2025-12-31"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"200 OK\", () => pm.response.to.have.status(200));",
+              "pm.test(\"agrega por equipo\", () => { const e = pm.response.json().equipos; pm.expect(e.length).to.be.above(0); pm.expect(e[0]).to.have.all.keys(\"equipo\",\"total_tickets\",\"abiertos\",\"horas_estimadas_total\",\"dias_promedio_resolucion\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "05 GET filtro inválido (400)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets?estado=BOGUS",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets"
+          ],
+          "query": [
+            {
+              "key": "estado",
+              "value": "BOGUS"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"400 Bad Request\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "06 GET total antes de POST",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets?page_size=1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets"
+          ],
+          "query": [
+            {
+              "key": "page_size",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"200\", () => pm.response.to.have.status(200)); pm.collectionVariables.set(\"total_antes\", pm.response.json().total);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "07 POST /tickets (201 + Location)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id_repositorio\": \"{{id_repositorio}}\",\n  \"id_desarrollador\": \"{{id_desarrollador}}\",\n  \"titulo\": \"Ticket creado desde Postman\",\n  \"prioridad\": \"ALTA\",\n  \"estado\": \"ABIERTO\",\n  \"fecha_creacion\": \"2026-12-01\",\n  \"horas_estimadas\": 7.5\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"201 Created\", () => pm.response.to.have.status(201));",
+              "pm.test(\"Location presente\", () => pm.expect(pm.response.headers.get(\"Location\")).to.include(\"/tickets/\"));",
+              "pm.collectionVariables.set(\"nuevo_id\", pm.response.json().id_ticket);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "08 POST FK inexistente (409)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id_repositorio\": 99999999,\n  \"id_desarrollador\": \"{{id_desarrollador}}\",\n  \"titulo\": \"Ticket creado desde Postman\",\n  \"prioridad\": \"ALTA\",\n  \"estado\": \"ABIERTO\",\n  \"fecha_creacion\": \"2026-12-01\",\n  \"horas_estimadas\": 7.5\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"409 Conflict\", () => pm.response.to.have.status(409));",
+              "pm.test(\"error de integridad referencial\", () => pm.expect(pm.response.json().detail.codigo_mysql).to.eql(1452));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "09 POST datos inválidos (400)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"id_repositorio\": \"{{id_repositorio}}\",\n  \"id_desarrollador\": \"{{id_desarrollador}}\",\n  \"titulo\": \"Ticket creado desde Postman\",\n  \"prioridad\": \"ALTA\",\n  \"estado\": \"ABIERTO\",\n  \"fecha_creacion\": \"2026-12-01\",\n  \"horas_estimadas\": -1\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"400 Bad Request\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "10 POST /tickets/lote con 1 inválido (409 + ROLLBACK)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets/lote",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets",
+            "lote"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"tickets\": [\n    {\n      \"id_repositorio\": \"{{id_repositorio}}\",\n      \"id_desarrollador\": \"{{id_desarrollador}}\",\n      \"titulo\": \"Ticket creado desde Postman\",\n      \"prioridad\": \"ALTA\",\n      \"estado\": \"ABIERTO\",\n      \"fecha_creacion\": \"2026-12-01\",\n      \"horas_estimadas\": 7.5\n    },\n    {\n      \"id_repositorio\": \"{{id_repositorio}}\",\n      \"id_desarrollador\": \"{{id_desarrollador}}\",\n      \"titulo\": \"Segundo ticket del lote\",\n      \"prioridad\": \"ALTA\",\n      \"estado\": \"ABIERTO\",\n      \"fecha_creacion\": \"2026-12-01\",\n      \"horas_estimadas\": 7.5\n    },\n    {\n      \"id_repositorio\": \"{{id_repositorio}}\",\n      \"id_desarrollador\": 99999999,\n      \"titulo\": \"Ticket creado desde Postman\",\n      \"prioridad\": \"ALTA\",\n      \"estado\": \"ABIERTO\",\n      \"fecha_creacion\": \"2026-12-01\",\n      \"horas_estimadas\": 7.5\n    }\n  ]\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"409 Conflict\", () => pm.response.to.have.status(409));",
+              "pm.test(\"indica ROLLBACK\", () => pm.expect(pm.response.json().detail.transaccion).to.include(\"ROLLBACK\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "11 GET total tras ROLLBACK (sin cambios)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets?page_size=1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets"
+          ],
+          "query": [
+            {
+              "key": "page_size",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"el lote fallido no insertó nada (solo el ticket del paso 07)\", () => pm.expect(pm.response.json().total).to.eql(parseInt(pm.collectionVariables.get(\"total_antes\")) + 1));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "12 PATCH /tickets/{id} (200)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets/{{nuevo_id}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets",
+            "{{nuevo_id}}"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"prioridad\": \"CRITICA\",\n  \"estado\": \"RESUELTO\",\n  \"fecha_cierre\": \"2026-12-10\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"200 OK\", () => pm.response.to.have.status(200));",
+              "pm.test(\"prioridad y estado actualizados\", () => { const j = pm.response.json(); pm.expect(j.prioridad).to.eql(\"CRITICA\"); pm.expect(j.estado).to.eql(\"RESUELTO\"); });"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "13 PATCH viola CHECK (409)",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets/{{nuevo_id}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets",
+            "{{nuevo_id}}"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"estado\": \"ABIERTO\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"409 Conflict\", () => pm.response.to.have.status(409));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "14 DELETE /tickets/{id} (204)",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets/{{nuevo_id}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets",
+            "{{nuevo_id}}"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"204 No Content\", () => pm.response.to.have.status(204));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "15 DELETE repetido (404)",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets/{{nuevo_id}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets",
+            "{{nuevo_id}}"
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"404 Not Found\", () => pm.response.to.have.status(404));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "16 Inyección SQL en filtro de texto (sin efecto)",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/tickets?repo=x' OR '1'='1",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "tickets"
+          ],
+          "query": [
+            {
+              "key": "repo",
+              "value": "x' OR '1'='1"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"200 y 0 resultados: el texto se trató como literal\", () => { pm.response.to.have.status(200); pm.expect(pm.response.json().total).to.eql(0); });"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

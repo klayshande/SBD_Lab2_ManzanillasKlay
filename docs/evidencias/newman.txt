@@ -1,0 +1,98 @@
+newman
+
+SBD Lab2 - API de tickets
+
+→ 00 Health
+  GET http://127.0.0.1:8000/health [200 OK, 140B, 51ms]
+  ✓  200 OK
+
+→ 01 GET /tickets (paginado y filtrado)
+  GET http://127.0.0.1:8000/tickets?page=1&page_size=5&estado=ABIERTO&prioridad=ALTA [200 OK, 1.56kB, 23ms]
+  ✓  200 OK
+  ✓  paginación y filtros
+
+→ 02 GET /tickets/{id} (200)
+  GET http://127.0.0.1:8000/tickets/4070 [200 OK, 398B, 5ms]
+  ✓  200 OK
+  ✓  trae el ticket pedido
+
+→ 03 GET /tickets/{id} inexistente (404)
+  GET http://127.0.0.1:8000/tickets/99999999 [404 Not Found, 189B, 11ms]
+  ✓  404 Not Found
+
+→ 04 GET /reportes/carga-equipos (JOIN + agregaciones)
+  GET http://127.0.0.1:8000/reportes/carga-equipos?estado=CERRADO&desde=2025-01-01&hasta=2025-12-31 [200 OK, 915B, 25ms]
+  ✓  200 OK
+  ✓  agrega por equipo
+
+→ 05 GET filtro inválido (400)
+  GET http://127.0.0.1:8000/tickets?estado=BOGUS [400 Bad Request, 273B, 3ms]
+  ✓  400 Bad Request
+
+→ 06 GET total antes de POST
+  GET http://127.0.0.1:8000/tickets?page_size=1 [200 OK, 469B, 25ms]
+  ✓  200
+
+→ 07 POST /tickets (201 + Location)
+  POST http://127.0.0.1:8000/tickets [201 Created, 420B, 8ms]
+  ✓  201 Created
+  ✓  Location presente
+
+→ 08 POST FK inexistente (409)
+  POST http://127.0.0.1:8000/tickets [409 Conflict, 272B, 6ms]
+  ✓  409 Conflict
+  ✓  error de integridad referencial
+
+→ 09 POST datos inválidos (400)
+  POST http://127.0.0.1:8000/tickets [400 Bad Request, 247B, 3ms]
+  ✓  400 Bad Request
+
+→ 10 POST /tickets/lote con 1 inválido (409 + ROLLBACK)
+  POST http://127.0.0.1:8000/tickets/lote [409 Conflict, 356B, 6ms]
+  ✓  409 Conflict
+  ✓  indica ROLLBACK
+
+→ 11 GET total tras ROLLBACK (sin cambios)
+  GET http://127.0.0.1:8000/tickets?page_size=1 [200 OK, 454B, 22ms]
+  ✓  el lote fallido no insertó nada (solo el ticket del paso 07)
+
+→ 12 PATCH /tickets/{id} (200)
+  PATCH http://127.0.0.1:8000/tickets/30012 [200 OK, 401B, 7ms]
+  ✓  200 OK
+  ✓  prioridad y estado actualizados
+
+→ 13 PATCH viola CHECK (409)
+  PATCH http://127.0.0.1:8000/tickets/30012 [409 Conflict, 253B, 6ms]
+  ✓  409 Conflict
+
+→ 14 DELETE /tickets/{id} (204)
+  DELETE http://127.0.0.1:8000/tickets/30012 [204 No Content, 81B, 5ms]
+  ✓  204 No Content
+
+→ 15 DELETE repetido (404)
+  DELETE http://127.0.0.1:8000/tickets/30012 [404 Not Found, 186B, 4ms]
+  ✓  404 Not Found
+
+→ 16 Inyección SQL en filtro de texto (sin efecto)
+  GET http://127.0.0.1:8000/tickets?repo=x' OR '1'='1 [200 OK, 183B, 4ms]
+  ✓  200 y 0 resultados: el texto se trató como literal
+
+┌─────────────────────────┬──────────────────┬──────────────────┐
+│                         │         executed │           failed │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│              iterations │                1 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│                requests │               17 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│            test-scripts │               17 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│      prerequest-scripts │                0 │                0 │
+├─────────────────────────┼──────────────────┼──────────────────┤
+│              assertions │               24 │                0 │
+├─────────────────────────┴──────────────────┴──────────────────┤
+│ total run duration: 531ms                                     │
+├───────────────────────────────────────────────────────────────┤
+│ total data received: 4.62kB (approx)                          │
+├───────────────────────────────────────────────────────────────┤
+│ average response time: 12ms [min: 3ms, max: 51ms, s.d.: 12ms] │
+└───────────────────────────────────────────────────────────────┘

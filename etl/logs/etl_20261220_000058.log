@@ -1,0 +1,14 @@
+00:00:58 | INFO    | ==== ETL SBD-Lab2 | ejecución 20261220_000058 ====
+00:00:58 | INFO    | [EXTRACT][CSV ] tickets.csv -> 30810 filas, columnas=['id_ticket', 'repositorio', 'asignado_a', 'titulo', 'prioridad', 'estado', 'fecha_creacion', 'fecha_cierre', 'horas_estimadas']
+00:00:58 | INFO    | [EXTRACT][JSON] equipos_desarrolladores.json -> 6 equipos, 68 miembros
+00:00:58 | WARNING | [EXTRACT][API ] intento 1/3 fallido (HTTP 403: API rate limit exceeded for 34.56.26.181. (But here's the good news: Authenticat)
+00:01:00 | WARNING | [EXTRACT][API ] intento 2/3 fallido (HTTP 403: API rate limit exceeded for 34.63.190.54. (But here's the good news: Authenticat)
+00:01:04 | INFO    | [EXTRACT][API ] GET https://api.github.com/orgs/pallets/repos -> 16 repositorios (respuesta en vivo; snapshot actualizado)
+00:01:05 | INFO    | [TRANSFORM][API ] leídos=16 normalizados=2 depurados(duplicados)=0 rechazados=0 insertados=16
+00:01:05 | INFO    | [TRANSFORM][JSON] leídos=68 normalizados=33 depurados(duplicados)=3 rechazados=5 insertados=60
+00:01:05 | INFO    | [TRANSFORM][CSV ] leídos=30810 normalizados=12900 depurados(duplicados)=210 rechazados=600 insertados=30000
+00:01:05 | INFO    | [LOAD] BEGIN  | filas antes: {'lenguaje': 0, 'repositorio': 0, 'equipo': 0, 'desarrollador': 0, 'ticket': 0, 'etl_rechazo': 0, 'etl_metrica': 0}
+00:01:05 | INFO    | [LOAD] dimensiones cargadas: 2 lenguajes, 16 repositorios, 6 equipos, 60 desarrolladores
+00:01:05 | ERROR   | [LOAD] ROLLBACK | FALLO SIMULADO (--simulate-failure) tras cargar las dimensiones y antes de los tickets
+00:01:05 | INFO    | [LOAD] filas tras el ROLLBACK: {'lenguaje': 0, 'repositorio': 0, 'equipo': 0, 'desarrollador': 0, 'ticket': 0, 'etl_rechazo': 0, 'etl_metrica': 0}
+00:01:05 | INFO    | ==== ETL ABORTADO (rollback) en 7.30 s | log: etl/logs/etl_20261220_000058.log ====

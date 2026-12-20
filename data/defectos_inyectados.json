@@ -1,0 +1,44 @@
+{
+ "filas_csv": 30810,
+ "tickets_validos_base": 30000,
+ "csv": {
+  "duplicado_exacto": 150,
+  "id_duplicado_distinto_contenido": 60,
+  "titulo_nulo": 120,
+  "fecha_invalida": 100,
+  "cierre_antes_de_creacion": 80,
+  "horas_invalidas": 90,
+  "repositorio_inexistente": 70,
+  "desarrollador_inexistente": 60,
+  "estado_cierre_inconsistente": 80,
+  "normalizable_prioridad": 5513,
+  "normalizable_estado": 5543,
+  "normalizable_fecha_ddmmyyyy": 3598,
+  "normalizable_horas_coma": 3028
+ },
+ "json": {
+  "usuario_duplicado": 3,
+  "email_faltante": 3,
+  "email_invalido": 2,
+  "pais_como_nombre(normalizable)": 6,
+  "equipo_con_formato_distinto(normalizable)": 2
+ },
+ "repos_usados": [
+  "pallets/.github",
+  "pallets/actions",
+  "pallets/click",
+  "pallets/flask",
+  "pallets/flask-docs",
+  "pallets/flask-ext-migrate",
+  "pallets/flask-sphinx-themes",
+  "pallets/flask-website",
+  "pallets/itsdangerous",
+  "pallets/jinja",
+  "pallets/markupsafe",
+  "pallets/pallets-sphinx-themes",
+  "pallets/quart",
+  "pallets/website",
+  "pallets/website-2016",
+  "pallets/werkzeug"
+ ]
+}
